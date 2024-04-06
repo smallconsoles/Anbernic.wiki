@@ -1,1 +1,1 @@
-Welcome to the Small Consoles wiki!
+Welcome to the Anbernic wiki!
