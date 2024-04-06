@@ -1,0 +1,5 @@
+# Przygotowanie
+
+# Potrzebne pliki
+
+# Instalacja
