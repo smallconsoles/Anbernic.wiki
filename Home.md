@@ -1,1 +1,1 @@
-Welcome to the Anbernic-RG353V wiki!
+Welcome to the Small Consoles wiki!
